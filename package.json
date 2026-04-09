@@ -1,0 +1,8 @@
+{
+  "name": "qmd-memory-workflow",
+  "version": "1.0.0",
+  "description": "QMD knowledge base memory workflow for Claude Code — hooks, rules, and templates for persistent AI memory",
+  "type": "module",
+  "keywords": ["claude-code", "plugin", "qmd", "memory", "knowledge-base"],
+  "license": "MIT"
+}
